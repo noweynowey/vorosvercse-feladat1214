@@ -1,0 +1,92 @@
+* {
+  color: darkred;
+  background-color: darksalmon;
+}
+
+body{
+  padding: 15px;
+  
+  
+  
+}
+
+h1{
+  text-align: center;
+}
+
+
+h2
+{
+	clear:both;
+	padding: 20px;
+}
+
+p{
+  margin: 5px;
+  text-align: justify;
+}
+
+
+
+
+#balkep{
+  float: left;
+  margin-right: 15px;
+  
+}
+
+#balkep2{
+  float: left;
+  
+  margin: 10px;
+  
+  
+}
+
+table{
+  box-shadow: 5px 5px 7px darkred;
+  
+}
+
+
+
+td{
+  border: 1px dotted darkred;
+  padding:  2px 16px 2px;
+}
+
+td:first-child {
+  font-weight: bold;
+  text-align: right;
+}
+
+td:nth-child(2) {
+  font-style: italic;
+  text-align: left;
+}
+
+.fejsor{
+  text-align: center;
+  background-color:  salmon;
+  color: darkred; 
+}
+
+.forras{
+  margin: 15px 75px 0px;
+  padding-top: 5px;
+  border-top: 1px solid darkred;
+  font-style: italic;
+ 
+}
+
+img{
+  box-shadow: 5px 5px 7px darkred;
+  width: 20%;
+  height: 40%;
+}
+
+.jumbotron 
+{
+	
+	background-color: darksalmon;
+}
